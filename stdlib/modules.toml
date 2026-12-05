@@ -1,0 +1,12 @@
+[language]
+name = "XEROS"
+extension = "xrs"
+version = "0.3.1-dev"
+
+[implemented]
+modules = ["core", "math", "string", "terminal"]
+commands = ["say", "calc", "let", "set", "sqrt", "abs", "floor", "ceil", "round", "upper", "lower", "len", "banner"]
+status = "experimental-interpreter"
+
+[not_implemented]
+modules = ["file", "json", "time", "random", "encoding", "crypto", "array", "regex", "net", "http", "database", "process", "gui"]

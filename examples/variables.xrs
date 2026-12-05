@@ -1,0 +1,4 @@
+let: $name = "XEROS";
+say: $name;
+let: $version = 2;
+say: $version;

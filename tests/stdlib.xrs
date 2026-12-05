@@ -1,0 +1,13 @@
+@math;
+@string;
+@terminal;
+
+banner: "XEROS  /\\  XEROS\nSECURE RUNTIME / STANDARD LIBRARY";
+upper: "xeros";
+lower: "NETWORK TOOL";
+len: "XEROS";
+sqrt: 144;
+abs: 0 - 20;
+floor: 3.9;
+ceil: 3.1;
+round: 3.6;

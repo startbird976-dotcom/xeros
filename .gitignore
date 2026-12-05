@@ -1,0 +1,41 @@
+# Build artifacts
+/build/
+/dist/
+/out/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Go
+*.test
+coverage.out
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.bak
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Packages
+*.deb
+*.tar.gz
+*.zip

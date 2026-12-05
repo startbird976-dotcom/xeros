@@ -1,0 +1,3 @@
+let: $base = 40;
+let: $answer = $base + 2;
+say: $answer;
