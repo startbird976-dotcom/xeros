@@ -185,7 +185,7 @@ APT_TOUCHED=1
 mkdir -p "$POOL" "$INDEX"
 install -m 644 "$PACKAGE_FILE" "$POOL/$DEB"
 
-dpkg-scanpackages --arch "$ARCH" pool /dev/null \
+ (cd "$REPO" && dpkg-scanpackages --arch "$ARCH" pool /dev/null) \
     > "$INDEX/Packages"
 
 gzip -9fk "$INDEX/Packages"
