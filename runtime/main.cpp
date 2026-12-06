@@ -207,10 +207,10 @@ int main(int argc, char** argv) {
     bool check_only = false;
     const char* source_path = nullptr;
     if (argc == 2 && (std::string(argv[1]) == "--version" || std::string(argv[1]) == "-V")) {
-        std::cout << "XEROS 0.3.1-dev\n"; return 0;
+        std::cout << "XEROS 0.3.2\n"; return 0;
     }
     if (argc == 2 && (std::string(argv[1]) == "--help" || std::string(argv[1]) == "-h")) {
-        std::cout << "XEROS 0.3.1-dev\nUsage: xeros <file.xrs> | xeros run <file.xrs> | xeros check <file.xrs>\n";
+        std::cout << "XEROS 0.3.2\nUsage: xeros <file.xrs> | xeros run <file.xrs> | xeros check <file.xrs>\n";
         return 0;
     }
     if (argc == 3 && (std::string(argv[1]) == "run" || std::string(argv[1]) == "check")) {

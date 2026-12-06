@@ -1,4 +1,4 @@
-# XEROS 0.3.1-dev — Source Release
+# XEROS 0.3.2 — Source Release
 
 XEROS is an experimental, interpreted programming-language prototype with a C lexer, C++ runtime, and Go command-line launcher. This is a real source release, but **not an industrial-ready language**. The implemented subset and known limitations are listed precisely below.
 

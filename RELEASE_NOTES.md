@@ -1,4 +1,4 @@
-# XEROS 0.3.1-dev Release Notes
+# XEROS 0.3.2 Release Notes
 
 This is a source-code release of the experimental XEROS interpreter.
 

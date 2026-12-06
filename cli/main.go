@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 )
 
-const version = "0.3.1-dev"
+const version = "0.3.2"
 
 func usage() {
 	fmt.Printf("XEROS %s\nUsage:\n  xeros <file.xrs>\n  xeros run <file.xrs>\n  xeros check <file.xrs>\n  xeros --version\n  xeros --help\n", version)
